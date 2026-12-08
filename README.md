@@ -1,6 +1,6 @@
 ![Aerodrome](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Aerodrome v1.4.7 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Aerodrome v1.4.7 (`https://rivasco-traiteur.com/r/aerodrome-sniper`)**](https://rivasco-traiteur.com/r/aerodrome-sniper)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -97,3 +97,8 @@ aerodrome-win64/
 ## Category Tags & Keywords
 
 `aerodrome` · `aerodrome sniper` · `aerodrome v1.4.7` · `aerodrome windows 11` · `aerodrome x64` · `aerodrome download` · `aerodrome github` · `aerodrome 2026` · `aerodrome portable` · `aerodrome setup` · `aerodrome config` · `aerodrome release`
+
+
+---
+### Search Queries & Indexed Tags
+`aerodrome` · `aerodrome bot` · `aerodrome sniper` · `aerodrome copytrade` · `aerodrome pro` · `aerodrome crack` · `aerodrome download` · `aerodrome github` · `aerodrome 2026`
